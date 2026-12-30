@@ -9,7 +9,7 @@ fi
 cd "$(dirname "$0")"
 
 file=PulseReader-macos.dmg
-base=https://github.com/PulseReader/pulse_app/releases/download
+base=https://github.com/PulseReader/PulseReader/releases/download
 fetched=$(mktemp -d)
 trap 'rm -rf "$fetched"' EXIT
 
@@ -44,7 +44,7 @@ cask "pulsereader" do
   url "$base/v#{version}/$file"
   name "PulseReader"
   desc "Log viewer for rotated files and SSH servers"
-  homepage "https://github.com/PulseReader/pulse_app"
+  homepage "https://github.com/PulseReader/PulseReader"
 
   depends_on macos: :monterey
 
