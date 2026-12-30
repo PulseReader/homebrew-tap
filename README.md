@@ -1,6 +1,14 @@
-# PulseReader Homebrew tap
+<p align="center">
+  <img src="docs/logo.svg" alt="PulseReader logo" width="96">
+</p>
 
-Installs PulseReader: the Mac app, and the command-line programs for macOS and Linux.
+<h1 align="center">PulseReader Homebrew tap</h1>
+
+<p align="center">Installs PulseReader: the Mac app, and the command-line programs for macOS and Linux.</p>
+
+| The Mac app | The terminal app |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/PulseReader/pulse_app/main/docs/viewer.png" alt="The PulseReader app's log viewer"> | <img src="https://raw.githubusercontent.com/PulseReader/pulse_tui/main/docs/tui.png" alt="pulse-tui in a terminal"> |
 
 | Program | What it does |
 | --- | --- |
