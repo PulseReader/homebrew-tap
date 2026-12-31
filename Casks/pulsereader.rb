@@ -1,6 +1,6 @@
 cask "pulsereader" do
-  version "0.1.0"
-  sha256 "c42c99dbbb5158a1580a0a9687e80d7e3ba31cdf72b777c43940968395ecf2af"
+  version "0.2.0"
+  sha256 "30098a3a5e8257eaae296ac4fac5bb4399e3c52be40a4a66ce50e98c965b3f75"
 
   url "https://github.com/PulseReader/PulseReader/releases/download/v#{version}/PulseReader-macos.dmg"
   name "PulseReader"
